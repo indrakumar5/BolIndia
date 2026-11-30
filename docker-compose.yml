@@ -1,0 +1,12 @@
+services:
+  bolindia:
+    build: .
+    container_name: bolindia-app
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      # Optional: uncomment to enable Gemini Live API + Nano Banana picture editing
+      # - GEMINI_API_KEY=${GEMINI_API_KEY}
+    restart: unless-stopped

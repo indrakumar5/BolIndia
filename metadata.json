@@ -1,0 +1,6 @@
+{
+  "name": "BolIndia",
+  "description": "Voice for Everyone. Access for All. A bilingual English and Hindi voice-first citizen services assistant with step-by-step guidance and an optional Live API + Nano Banana picture editor.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
